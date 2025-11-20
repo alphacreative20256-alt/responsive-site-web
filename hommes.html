@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>www.shop.com</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+     crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Playwrite+CZ:wght@100..400&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    overflow-x: hidden;
+     
+}
+
+header{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    cursor: pointer;
+    transition: 0.4s ease;
+    background-color: #f5f5f5;
+    align-items: center;
+    justify-content: space-around;
+    display: flex;
+    text-transform: capitalize;
+    padding: 8px 11px;
+   z-index: 100;
+}
+
+
+
+header ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+
+header a{
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.4s ease;
+    color: #333;
+    font-size: 14px;
+}
+
+
+header a:hover{
+    color: orange;
+}
+
+header h1{
+    font-size: 23px;
+}
+
+
+.decor{
+    color: orange;
+}
+
+
+.btn.active span:nth-child(1){
+    transform: translateY(8px) rotate(45deg);
+}
+
+.btn.active span:nth-child(2){
+    opacity: 0;
+}
+
+.btn.active span:nth-child(3){
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+.btn{
+    width: 25px;
+    height: 20px;
+    cursor: pointer;
+    justify-content: space-between;
+    display:flex;
+    flex-direction: column;
+}
+
+.btn {
+    display: none;
+}
+
+.btn span{
+    width: 100%;
+    height: 3px;
+    display: block;
+    transition: 0.2s ease;
+    justify-content: space-between;
+    background-color: #333;
+    border-radius: 3px;
+    
+}
+
+
+
+@media(max-width:505px){
+     .navbar{
+        position: absolute;
+        top: 39px;
+        left: 0px;
+        right: 0px;
+        cursor: pointer;
+        transition: 0.2px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        background-color: #333;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+     }
+
+     .navbar.active{
+        max-height: 300px;
+        opacity: 1;
+     }
+
+     .navbar ul{
+        padding: 10px 0px;
+        cursor: pointer;
+        transition: 0.4s ease;
+        flex-direction: column;
+     }
+
+     .navbar a{
+        padding: 10px 0px;
+        display: block;
+        cursor: pointer;
+        transition: 0.4s ease;
+        color: #fff;
+     }
+
+     .btn{
+        display: flex;
+     }
+}
+
+/* deuxieme permet de gerer lorsqu' on arrive sur 243 */
+
+@media(max-width:243px){
+       .navbar{
+        position: absolute;
+        top: 45px;
+        left: 0px;
+        right: 0px;
+        cursor: pointer;
+        transition: 0.2px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        background-color: #333;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+     }
+
+     .navbar.active{
+        max-height: 300px;
+        opacity: 1;
+     }
+
+     .navbar ul{
+        padding: 10px 0px;
+        cursor: pointer;
+        transition: 0.4s ease;
+        flex-direction: column;
+     }
+
+     .navbar a{
+        padding: 10px 0px;
+        display: block;
+        cursor: pointer;
+        transition: 0.4s ease;
+        color: #fff;
+     }
+
+     .btn{
+        display: flex;
+     }
+}
+
+/* troisieme media query lorsqu' on est sur media query de 221 */
+ @media(max-width:221px){
+     .navbar{
+        position: absolute;
+        top: 45px;
+        left: 0px;
+        right: 0px;
+        cursor: pointer;
+        transition: 0.2px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        background-color: #333;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+     }
+
+     .navbar.active{
+        max-height: 300px;
+        opacity: 1;
+     }
+
+     .navbar ul{
+        padding: 10px 0px;
+        cursor: pointer;
+        transition: 0.4s ease;
+        flex-direction: column;
+     }
+
+     .navbar a{
+        padding: 10px 0px;
+        display: block;
+        cursor: pointer;
+        transition: 0.4s ease;
+        color: #fff;
+     }
+
+     .btn{
+        display: flex;
+     }
+ }
+
+
+ .section_one{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 79dvh;
+    text-align: center;
+     background-color: rgb(88, 187, 88);
+    color: #fff;
+    clip-path: polygon(20% 0%, 80% 0%, 100% 0, 100% 89%, 80% 100%, 20% 100%, 0 90%, 0 0);
+ }
+
+ .section_one p{
+     font-size: 14px;
+ }
+
+ .article{
+    margin-top: 10px;
+ }
+
+ .division_article h1{
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+    position: relative;
+    margin-left: 30px;
+ }
+
+ .division_article h1::after{
+    position: absolute;
+    bottom: 0px;
+    margin: -5px;
+    left: 0px;
+    content: "";
+    background-color: orange;
+    cursor: pointer;
+    width: 25px;
+    height: 1px;
+ }
+
+
+ .division_article span{
+    color: orange;
+ }
+ 
+ .row_col{
+     border: 1px solid #ccc;
+     width: 158px;
+     padding-left: 3px;
+     padding-top: 4px;
+     padding-bottom: 15px;
+     position: relative;
+ }
+
+ .row_col:hover{
+    box-shadow: 10px 10px 8px rgba(0 , 0 , 0, 0.2);
+ }
+
+
+
+ .row_col::after{
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    font-size: 10px;
+    content: "sale";
+    background-color: orange;
+    color: #fff;
+    cursor: pointer;
+    padding: 2px;
+    text-align: center;
+ }
+
+
+
+ .thumbnail{
+    width: 140px;
+    height: 140px;
+ }
+
+ .desc{
+    font-weight: bold;
+    font-size: 18px;
+
+ }
+
+ .price{
+    font-weight: bold;
+    font-size: 12px; 
+ }
+
+ #btn_col{
+    border: 1px solid orange;
+    position: relative;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.4s ease;
+    border-top-right-radius: 2rem;
+    z-index: 1;
+    color: #333;
+    font-size: 11px;
+    padding: 8px 11px;
+}
+
+#btn_col::after{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    transition: 0.3s ease;
+    width: 0;
+    height: 100%;
+    z-index: -1;
+    content: "";
+    background-color: orange;
+    cursor: pointer;
+    border-top-right-radius: 2rem;
+}
+
+#btn_col:hover::after{
+    width: 100%;
+}
+
+
+.containt_article{
+    margin-top: 30px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.contenuss{
+     margin-top: 15px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+.ensemble h1{
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+    position: relative;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+
+ .ensemble h1::after{
+    position: absolute;
+    bottom: 0px;
+    margin: -5px;
+    left: 0px;
+    content: "";
+    background-color: orange;
+    cursor: pointer;
+    width: 25px;
+    height: 1px;
+ }
+
+
+ .ensemble span{
+    color: orange;
+ }
+
+
+ .light{
+    margin-top: 30px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+ }
+
+
+ .black{
+    margin-top: 30px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+ }
+
+
+ .divis{
+     margin-top: 30px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+ }
+
+
+ .flicht{
+    margin-top: 30px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+ }
+
+ #btn_col6{
+    border: 1px solid orange;
+    padding: 8px 10px;
+    font-size: 12px;
+    border-radius: 2rem;
+    background-color: orange;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.4s ease;
+    color: #fff;
+ }
+
+
+ #btn_col6:hover{
+    background-color: #000;
+    border: 1px solid #000;
+ }
+ /* le media query prend fin ici maintenant */
+
+ /* footer pied de page */
+
+.pied {
+  background: #111;
+  margin-top: 14px;
+  color: #eee;
+  padding: 40px 20px 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-section h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #fff;
+}
+
+.footer-logo {
+  color: #f5c14e;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.footer-section p {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 22px;
+}
+
+.footer-section ul {
+  padding: 0;
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-section ul li a:hover {
+  color: #f5c14e;
+}
+
+/* Réseaux sociaux */
+.social-links a {
+  font-size: 20px;
+  margin-right: 12px;
+  color: #f5c14e;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 10px;
+  border-top: 1px solid #333;
+  padding-top: 12px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.mousemove{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 3rem;
+    background-color: orange;
+    transform: translate(-50% , -50%);
+    z-index: -1;
+}
+
+
+/* button de l' accueil */
+
+.col30{
+    text-align: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+
+#btn_col60{
+    border: 1px solid orange;
+    border-top-right-radius: 2rem;
+    border-bottom-left-radius: 2rem;
+    cursor: pointer;
+    transition: 0.4s ease;
+    background-color: orange;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 11px;
+    font-size: 12px;
+}
+
+#btn_col60:hover{
+    background-color: #333;
+}
+
+
+.col30 a:hover{
+    background-color: #333;
+    border: 1px solid #333;
+    border-top-right-radius: 2rem;
+    border-bottom-left-radius: 2rem;
+
+}
+
+.star{
+    font-size: 12px;
+    color: orange;
+}
+
+
+.bttom{
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    padding: 6px;
+    border-radius: 2rem;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.4s ease;
+    background-color: orange;
+    color: #fff;
+    display: none;
+}
+
+.bttom:hover{
+    background-color: #333;
+}
+
+
+#btn_wat{
+    border: 1px solid orange;
+    cursor: pointer;
+    transition: 0.4s ease;
+    padding: 7px 10px;
+    color: #333;
+    border-bottom-left-radius: 2rem;
+    border-top-right-radius: 2rem;
+    z-index: 1;
+    position: relative;
+    font-size: 13px;
+    text-decoration: none;
+
+}
+
+#btn_wat::after{
+    position: absolute;
+    content: "";
+    z-index: -1;
+    border-bottom-left-radius: 2rem;
+     border-top-right-radius: 2rem;
+    width: 0%;
+    height: 100%;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    background-color: orange;
+    cursor: pointer;
+    transition: 0.4S ease;
+}
+
+#btn_wat:hover::after{
+     width: 100%;
+}
+    </style>
+</head>
+<body>
+    
+    <!-- entete -->
+    <header class="entete">
+         <h1><em><span class="decor">T</span>opChaussures</em></h1>
+           <div class="btn">
+               <span class="bars"></span>
+               <span class="bars"></span>
+               <span class="bars"></span>
+           </div>
+           <nav class="navbar"> 
+               <ul>
+                   <li><a href="index.html">accueil</a></li>
+                   <li><a href="#">nouveautés</a></li>
+                   <li><a href="hommes.html">hommes</a></li>
+                   <li><a href="#">femmes</a></li>
+               </ul>
+           </nav>
+  </header>
+  <section class="section_one">
+       <div class="contianer">
+           <div class="row">
+                <h2><em>Découvrez notre collection de chaussures pour hommes.</em></h2>
+                <p>Alliant confort, style et durabilité, nos modèles sont conçus pour accompagner <br>
+                     toutes vos journées, du bureau aux sorties décontractées.</p>
+           </div>
+           <div class="col30">
+                  <a href="hommes.html" id="btn_col60" >hommes</a>
+                   <a href="accueil" id="btn_col60">accueil</a>
+            </div>
+       </div>
+  </section>
+
+  <section class="article">
+      <div class="division_article">
+            <h1><span>a</span>ir force</h1>
+        </div>
+
+            <div class="containt_article">
+
+    <div class="row_col">
+        <img src="air2.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Air force</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">10.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Air%20Force%20-%20Pointure%2038%20-%2010.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 38 et prix 10.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="air3.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Air force</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">10.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Air%20Force%20-%20Pointure%2039%20-%2010.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 39 et prix 10.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="air4.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Air force</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">5000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Air%20Force%20-%20Pointure%2037%20-%205.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 37 et prix 5.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="air5.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Air force</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">8000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Air%20Force%20-%20Pointure%2040%20-%208.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 40 et prix 8.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+</div>
+
+    <div class="contenuss">
+
+    <div class="row_col">
+        <img src="r1.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Air force</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">9.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Air%20Force%20-%20Pointure%2038%20-%209.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 38 et prix 9.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="r2.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Air force</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">10.500Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Air%20Force%20-%20Pointure%2039%20-%2010.500Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 39 et prix 10.500Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="r3.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Air force</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">11.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Air%20Force%20-%20Pointure%2040%20-%2011.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 40 et prix 11.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="r4.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Air force</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">12.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Air%20Force%20-%20Pointure%2041%20-%2012.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 41 et prix 12.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+</div>
+
+  </section>
+
+  <section class="section_two">
+       <div class="ensemble">
+          <h1><em><span>j</span>ordan</em></h1>
+       </div>
+
+       <div class="light">
+
+    <div class="row_col">
+        <img src="j1.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Jordan</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">13.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Jordan%20-%20Pointure%2038%20-%2013.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 38 et prix 13.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="j2.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Jordan</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">12.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Jordan%20-%20Pointure%2039%20-%2012.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 39 et prix 12.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="j3.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Jordan</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">15.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Jordan%20-%20Pointure%2040%20-%2015.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 40 et prix 15.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="j4.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Jordan</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">10.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Jordan%20-%20Pointure%2041%20-%2010.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 41 et prix 10.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+</div>
+
+       <div class="black">
+
+    <div class="row_col">
+        <img src="j5.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Jordan</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">17.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Jordan%20-%20Pointure%2042%20-%2017.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 42 et prix 17.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="j6.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Jordan</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">20.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Jordan%20-%20Pointure%2043%20-%2020.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 43 et prix 20.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="j7.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Jordan</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">14.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Jordan%20-%20Pointure%2041%20-%2014.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 41 et prix 14.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="jordan3.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">Jordan</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">13.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20Jordan%20-%20Pointure%2040%20-%2013.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 40 et prix 13.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+</div>
+
+  </section>
+
+  <section class="section_three">
+        <div class="ensemble">
+          <h1><em><span>n</span>ew balance</em></h1>
+       </div>
+
+      <div class="divis">
+      <div class="row_col">
+        <img src="n1.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">New Balance</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">11.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20New%20Balance%20-%20Pointure%2038%20-%2011.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 38 et prix 11.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="n2.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">New Balance</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">12.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20New%20Balance%20-%20Pointure%2039%20-%2012.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 39 et prix 12.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="n3.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">New Balance</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">13.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20New%20Balance%20-%20Pointure%2040%20-%2013.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 40 et prix 13.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="n4.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">New Balance</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">10.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20New%20Balance%20-%20Pointure%2041%20-%2010.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 41 et prix 10.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+</div>
+
+
+<div class="flicht">
+
+    <div class="row_col">
+        <img src="n5.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">New Balance</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">13.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20New%20Balance%20-%20Pointure%2038%20-%2013.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 38 et prix 13.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="n6.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">New Balance</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">14.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20New%20Balance%20-%20Pointure%2039%20-%2014.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 39 et prix 14.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="n7.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">New Balance</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">15.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20New%20Balance%20-%20Pointure%2040%20-%2015.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 40 et prix 15.000Frcfa')" class="btn_wat">Achat WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="row_col">
+        <img src="n9.jpeg" alt="" class="thumbnail">
+        <div class="col6">
+            <p class="desc">New Balance</p>
+            <span class="star"><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-solid fa-star"></i></span><br>
+            <p class="price">16.000Frcfa</p><br>
+            <a href="https://wa.me/2250768248664?text=Bonjour,%20je%20souhaite%20commander%20New%20Balance%20-%20Pointure%2041%20-%2016.000Frcfa"
+               target="_blank" id="btn_wat" onclick="alert('Commander via WhatsApp avec pointure 41 et prix 16.000Frcfa')">Achat WhatsApp</a>
+        </div>
+    </div>
+
+</div>
+
+       <div class="divis_arrow" style="text-align: center; margin-top: 20px;">
+            <a href="#" id="btn_col6">voir plus</a>
+       </div>
+  </section>
+
+<footer class="pied">
+  <div class="footer-container">
+
+    <!-- Logo + texte -->
+    <div class="footer-section">
+      <h3 class="footer-logo">TopChaussures</h3>
+      <p>Votre boutique en ligne de chaussures modernes, confortables et accessibles.  
+      Qualité – Style – Satisfaction.</p>
+    </div>
+
+    <!-- Liens rapides -->
+    <div class="footer-section">
+      <h4>Liens rapides</h4>
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">Boutique</a></li>
+        <li><a href="#">À propos</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-section">
+      <h4>Contact</h4>
+      <p>📞 +225 07 68 24 86 64</p>
+      <p>📧 contact@chaussureshop.com</p>
+      <p>📍 Abidjan, Côte d’Ivoire</p>
+    </div>
+
+    <!-- Réseaux sociaux -->
+    <div class="footer-section">
+      <h4>Suivez-nous</h4>
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> TopChaussures — Tous droits réservés.</p>
+  </div>
+</footer>
+<div class="bttom"><i class="fa-solid fa-arrow-down"></i></div>
+<div class="mousemove"></div>
+<div class="but"><i class="fa-solid fa-arrow-down"></i></div>
+
+  <script>
+       let entete=document.querySelector('.navbar');
+       let btn=document.querySelector('.btn');
+
+        btn.addEventListener('click',()=>{
+            entete.classList.toggle('active');
+            btn.classList.toggle('active');
+        });
+
+        // ........................................
+        let mousemove=document.querySelector('.mousemove');
+        window.addEventListener('mousemove',(e)=>{
+            mousemove.style.left=e.pageX +"px";
+            mousemove.style.top=e.pageY +"px";
+        });
+
+
+        // .......................................
+    let bttom = document.querySelector('.bttom');
+
+// Afficher / cacher le bouton au scroll
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+        bttom.style.display = "block";
+    } else {
+        bttom.style.display = "none";
+    }
+});
+
+// Action du bouton pour remonter en haut
+bttom.addEventListener('click', () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+// .......................................
+    let but = document.querySelector('.bttom');
+
+// Afficher / cacher le bouton au scroll
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+        but.style.display = "block";
+    } else {
+        but.style.display = "none";
+    }
+});
+
+// Action du bouton pour remonter en haut
+but.addEventListener('click', () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+  </script>
+</body>
+</html>
